@@ -90,7 +90,7 @@ The theme carries across all stages including the downloadable certificate.
 
 ## Running it
 
-**Live version** - https://gaisma22.github.io/mongodb-investigation/
+**Live version** - [Play](https://strcat22.github.io/mongodb-investigation/)
 
 No installation needed. Three ways to run it:
 
